@@ -1,0 +1,71 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+html body main table {
+  border: 5px solid white;
+  width: 500px;
+  
+}
+html body main table tr td,
+html body main table tr th {
+  padding: 10px;
+}
+
+html body main table tr .c1,
+html body main table tr .c12 {
+  background-color: greenyellow;
+}
+html body main table tr .c2,
+html body main table tr .c11 {
+  background-color: red;
+}
+html body main table tr .c3,
+html body main table tr .c4 {
+  background-color: burlywood;
+}
+html body main table tr .c5,
+html body main table tr .c6 {
+  background-color: palegreen;
+}
+html body main table tr .c7,
+html body main table tr .c14 {
+  background-color: skyblue;
+}
+html body main table tr .c8,
+html body main table tr .c13 {
+  background-color: purple;
+}
+html body main table tr .c9,
+html body main table tr .c10 {
+  background-color:yellow;
+}
+html body main table tr .c15 {
+  background-color: rgb(87, 5, 87);
+}
+html body main table tr .c1 {
+  background-color: greenyellow;
+}
+html body main table tr .c1 {
+  background-color: greenyellow;
+}
+html body main table tr .c1 {
+  background-color: greenyellow;
+}
+html body main table tr .c1 {
+  background-color: greenyellow;
+}
+html body main table tr .c1 {
+  background-color: greenyellow;
+}
+html body main table tr .c1 {
+  background-color: greenyellow;
+}
+html body main table tr .c1 {
+  background-color: greenyellow;
+}
+html body main table tr .c1 {
+  background-color: greenyellow;
+}
